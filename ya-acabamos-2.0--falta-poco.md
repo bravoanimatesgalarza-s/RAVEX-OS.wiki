@@ -1,0 +1,1 @@
+bueno ya tengo la mitad de el codigo
